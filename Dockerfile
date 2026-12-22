@@ -79,7 +79,7 @@ LABEL org.opencontainers.image.source="https://github.com/ibmstorage/alloy-conta
 LABEL cpe=cpe:/a:redhat:ceph_storage:9.2::el10
 
 # Z-stream indicator
-LABEL Z-VERSION="9.2"
+LABEL Z-VERSION="9.2z1"
 
 ENTRYPOINT ["/bin/alloy"]
 ENV ALLOY_DEPLOY_MODE=docker
